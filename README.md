@@ -5,6 +5,6 @@ demo project
 - Student B
 - Student C
 ##Project Description
-demo project for checking Pull & Merger Request updtion
+demo project for checking Pull & Merger Request updt
 
 ### Registration Page Details
