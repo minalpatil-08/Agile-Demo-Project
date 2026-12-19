@@ -4,3 +4,6 @@ demo project
 - Student A
 - Student B
 - Student C
+##Project Description
+demo project for checking Pull & Merger Request updtion
+
